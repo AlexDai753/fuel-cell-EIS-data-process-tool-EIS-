@@ -1,0 +1,38 @@
+# Task6: EIS Nyquist图配置文件
+
+# 列名映射配置
+column_mapping:
+  # 标准列名定义
+  standard_columns:
+    current: "DCF输入电流"
+    z_real: "EIS阻抗实部"
+    z_imag: "EIS阻抗虚部"
+    frequency: "EIS频率反馈"
+
+  # 用户自定义映射（自动保存）
+  user_mappings: {}
+
+# 工况列配置
+condition_columns:
+  # 自动检测模式
+  auto_detect: true
+
+  # 工况列识别关键词
+  keywords:
+    temperature: ["温度", "TEMP", "Temperature", "T", "temp"]
+    humidity: ["湿度", "RH", "Humidity", "H", "hum"]
+    pressure: ["压力", "PRESS", "Pressure", "P", "press"]
+    flow: ["流量", "FLOW", "Flow", "flow"]
+
+# 数据处理配置
+data_processing:
+  encoding:
+    - utf-8
+    - gbk
+    - gb2312
+
+# 可视化配置
+visualization:
+  group_by_condition: true
+  color_scheme: "viridis"
+  chart_height: 500
